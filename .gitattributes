@@ -1,0 +1,3 @@
+# Windows launchers must keep CRLF line endings when cloned or downloaded.
+*.bat text eol=crlf
+*.txt text eol=crlf
