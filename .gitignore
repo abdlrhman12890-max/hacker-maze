@@ -1,0 +1,16 @@
+# compiled output
+out/
+*.class
+
+# files the Windows launcher creates (see START-HACKERMAZE.bat)
+jdk/
+jdk-download.zip
+jdk-download.sha256
+build-sources.txt
+logs/
+
+# editors and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
