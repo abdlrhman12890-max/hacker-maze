@@ -4,6 +4,10 @@ A small JavaFX maze game built as a data structures course project. Every struct
 
 You are the hacker (cyan dot). Take the key (gold), cross the guard's corridor, reach the server (green). A guard patrols the bottom corridor forever, and touching him sends you back.
 
+![Hacker Maze running: the maze on the left, the structure monitor on the right](gameplay.png)
+
+*The game running: the maze on the left, and the structure monitor showing the undo stack, the guard's patrol queue and the move log.*
+
 ## The four hand-built structures
 
 | Structure | File | What it does in the game |
